@@ -1,4 +1,4 @@
-# DBM 음성팩 제작 가이드 (Voice version 20)
+# DBM 음성팩 제작 가이드 (Voice version 21)
 
 ## 1. 준비물
 
@@ -94,14 +94,15 @@ X-DBM-Voice-Version - DBM 음성팩 버전 번호이며 DBM 업데이트에 따�
 
 X-DBM-Voice-HasCount - 카운트용 음성이 들어있을때 1로 하시고 없으면 0으로 하십시오. 카운트 음성을 빼놓고 만드는 경우는 없으니까 1로 하면 됩니다
 
-## 5. 본섭 클래식 전용 toc 제작
+## 5. 본섭 포에버 클래식 전용 toc 제작
 위에 설명했듯 Interface의 버전 넘버를 여러개 입력하는 식으로 본섭과 클래식을 동시에 지원할 수 있습니다. 하지만 다른 이유가 있어서 본섭과 클래식의 toc 버전을 따로 만들고 싶다면 아래와 같이 toc 파일을 클래식 버전 별로 생성하면 됩니다.
 
 ```
-DBM-VP보이스팩이름_Mainline.toc - 본섭 toc입니다
-DBM-VP보이스팩이름_Vanilla.toc - 오리지널 클래식 (시대 서버) toc 버전이 들어가야 합니다
-DBM-VP보이스팩이름_TBC.toc - 불성 20주년 toc 버전이 들어가야 합니다
-DBM-VP보이스팩이름_Mists.toc - 판다 클래식 toc 버전이 들어가야 합니다
+DBM-VP보이스팩이름_Standard.toc - 본섭
+DBM-VP보이스팩이름_Forever.toc - 포에버
+DBM-VP보이스팩이름_Vanilla.toc - 오리지널 클래식 (하드코어, 시대 서버)
+DBM-VP보이스팩이름_TBC.toc - 불성 20주년
+DBM-VP보이스팩이름_Mists.toc - 판다 클래식
 ```
 
 각 버전별 내용은 4번의 toc 양식과 동일하게 작성하면 됩니다.
